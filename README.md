@@ -2,7 +2,7 @@
 
 An independent data-analysis portfolio covering passenger demand, booking value, cancellations, capacity and punctuality across Excel/Google Sheets, PostgreSQL, Python, Power BI and Tableau.
 
-**All project data is synthetic.** The sample contains **768 simulated runs sampled from 19,708 scheduled runs**. These are not actual IRCTC or Indian Railways business results, network-wide estimates or forecasts. This project is not affiliated with either organization.
+**All project data is synthetic.** The sample contains **768 simulated runs sampled from 19,708 scheduled runs**. These are not actual IRCTC or Indian Railways business results, network-wide estimates or forecasts. This project is not affiliated with either organization...
 
 ![Power BI overview](power_bi/screenshots/01_overview.png)
 
